@@ -1,0 +1,19 @@
+# Build artifacts
+*.so
+*.o
+*.a
+
+# Build directories
+build/
+_build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
